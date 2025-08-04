@@ -1,0 +1,13 @@
+DROP TABLE IF EXISTS 
+    bookings,
+    cities,
+    movies,
+    reviews,
+    shows,
+    states,
+    theatres,
+    tickets,
+    transactions,
+    users,
+    seat_bookings
+CASCADE;
